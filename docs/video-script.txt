@@ -1,0 +1,186 @@
+========================================================================
+NORTHTRACKS (v0.1.0-beta) - VIDEO SCRIPT & BULLET POINTS
+========================================================================
+Project  : NorthTracks
+License  : MIT (Free & Open Source)
+Release  : https://github.com/nishantkumrmishra/NorthTracks/releases/tag/v0.1.0-beta
+
+
+------------------------------------------------------------------------
+PART 1: KEY BULLET POINTS TO MENTION (QUICK CHECKLIST)
+------------------------------------------------------------------------
+
+- What it is:
+  NorthTracks v0.1.0-beta - a fast, lightweight, open-source music
+  player for Windows (MIT License).
+
+- Super Lightweight:
+  Built with Rust + Tauri 2 instead of heavy Electron. The portable
+  app is under 6 MB and uses very little RAM.
+
+- 100% Local & Private:
+  No login, no account, no ads, and zero tracking. No user data is
+  sent anywhere; all music, settings, and playlists stay on your PC.
+
+- Clean Windows Fluent Design:
+  Light Mode and Dark Mode, Windows 11 rounded corners or Windows 10
+  sharp corners, collapsible sidebar, and animated equalizer bars on
+  the active track (which smoothly turn into 3 dots when paused).
+
+- Online Search + Spotify & YouTube Links:
+  Search songs, artists, and albums via JioSaavn CDN, or paste a
+  Spotify or YouTube / YouTube Music link to match and download songs.
+
+- Audio Format (Important to Mention):
+  Downloads save in M4A format (320 kbps or 160 kbps AAC) - NOT MP3
+  and NOT lossless FLAC. Local playback still supports MP3, FLAC, WAV,
+  OGG, M4A, and AAC files already on your computer.
+
+- Auto-Organized Music Folder:
+  Embeds cover art and song tags (Title, Artist, Album, Year, Track #)
+  inside each .m4a file and saves cover.jpg in your Windows Music
+  folder cleanly under Artist\Album\, Playlists\, and Liked\.
+
+- Physical Liked Folder & Instant Delete:
+  Liking a downloaded song physically moves the file into your
+  Music\Liked\ folder. After downloading, the download icon turns into
+  a Delete button that permanently removes files from disk after a
+  quick confirmation.
+
+- Synced Lyrics & 10-Band Equalizer:
+  Full-screen synced lyrics (local .lrc files, embedded tags, LRCLIB,
+  and online fallback) with auto-scroll and +/- 0.5s sync adjustment,
+  plus a built-in 10-band EQ, ReplayGain, Crossfade, and Sleep Timer.
+
+- 3 Download Variants on GitHub:
+  1. Standard Setup (~2.7 MB)   - Best for modern Windows 10/11 PCs.
+  2. Portable EXE (~5.8 MB)     - Single file, no install required.
+  3. Full Offline Setup (~287 MB) - Includes Edge WebView2 + VC++ runtime.
+
+- First-Launch & Windows 7 Note:
+  Because the beta is not code-signed yet, Windows SmartScreen may
+  appear once - click "More info" -> "Run anyway". Windows 7 SP1 users
+  need WebView2 Runtime v109 installed separately.
+
+
+------------------------------------------------------------------------
+PART 2: FULL SPOKEN VIDEO SCRIPT (EASY & SIMPLE ENGLISH)
+------------------------------------------------------------------------
+
+[0:00 - 0:25] 1. INTRO & HOOK
+(Visual: Show NorthTracks main window + file size / Task Manager)
+
+"Hey everyone! Today I want to show you NorthTracks, a new free and
+open-source music player I built for Windows.
+
+Most music apps today are slow, full of ads, ask you to log in, or
+track everything you listen to. NorthTracks is 100% local and private -
+no login, no ads, no tracking, and it takes less than 6 MB on your PC."
+
+
+[0:25 - 0:55] 2. CLEAN WINDOWS DESIGN & HOME SCREEN
+(Visual: Toggle Light/Dark mode, play & pause a song on Home)
+
+"Let's take a quick look around the app. It has a clean Windows Fluent
+design with both Light Mode and Dark Mode, and you can even switch
+between Windows 11 rounded corners and Windows 10 sharp corners in
+Settings.
+
+On the Home tab, you only see your own local music library - your recent
+songs, best picks, and liked songs. Notice the small equalizer bars on
+the playing song - they move up and down with the music, and smoothly
+turn into three dots when you pause."
+
+
+[0:55 - 1:35] 3. SEARCH, ARTIST PAGES & SPOTIFY / YOUTUBE LINKS
+(Visual: Search an artist, scroll Songs & Singles, paste a Spotify/YT link)
+
+"Now let's check the Search tab. You can search for any song, singer,
+or album, and listen directly through the online CDN. You get a clean
+Top Result artist card, a scrollable list of Songs & Singles, and all
+their albums right below.
+
+Even better - if you have a Spotify or YouTube Music link, just paste
+the link into the search bar or use Add Music -> Import from Link.
+NorthTracks automatically reads the track details and finds matching
+songs you can play or download right away."
+
+
+[1:35 - 2:20] 4. DOWNLOADS, AUDIO FORMAT & FOLDER ORGANIZATION
+(Visual: Download a song, open File Explorer -> Music\Artist\Album\)
+
+"Let's talk about downloads, because NorthTracks handles files a little
+smarter than most players.
+
+First, one honest note: online downloads save in M4A format (320 kbps
+or 160 kbps AAC) - it does NOT download MP3 or lossless FLAC files. Of
+course, if you already have MP3 or FLAC files on your PC, NorthTracks
+plays those locally too.
+
+Every downloaded song automatically gets the album artwork, artist,
+album name, and year embedded inside the file, and gets sorted neatly
+inside your Windows Music folder under Artist\Album\ - so everything
+stays clean even outside the app."
+
+
+[2:20 - 2:45] 5. REAL LIKED FOLDER & INSTANT DELETE
+(Visual: Click Heart -> show Liked folder; click Delete confirmation)
+
+"Two more small features that make file management super easy:
+
+When you click the Heart / Like button on a downloaded song, NorthTracks
+actually moves that real music file into a Liked folder inside your
+Music directory.
+
+And once a song is downloaded, the download icon changes into a Delete
+button. Clicking it asks for a quick confirmation and deletes the file
+straight from your disk without leaving clutter behind."
+
+
+[2:45 - 3:20] 6. SYNCED LYRICS, EQUALIZER & PLAYLISTS
+(Visual: Open Full Screen Lyrics, click artist name, open 10-band EQ)
+
+"Click the bottom player bar or lyrics icon to open Full Screen Synced
+Lyrics. It automatically looks for local .lrc files, embedded lyrics,
+and online synced lyrics - with auto-scroll and +/- 0.5s sync
+adjustment. And if you click any artist's name here or in the player
+bar, it jumps straight to search for that artist.
+
+You also get a 10-band Equalizer, presets, ReplayGain, crossfade, a
+sleep timer, and custom offline playlists."
+
+
+[3:20 - 3:55] 7. HOW TO DOWNLOAD & OUTRO
+(Visual: Show GitHub Releases page & 3 download files)
+
+"NorthTracks v0.1.0-beta is live on GitHub right now under the MIT
+License, and there are three download options depending on your PC:
+1. Standard Setup (~2.7 MB) - best for most Windows 10 and 11 PCs.
+2. Portable EXE (~5.8 MB) - single file, no installation needed.
+3. Full Offline Setup (~287 MB) - includes Microsoft Edge WebView2 and
+   Visual C++ inside, great for PCs without internet.
+
+Because this is an early beta and not code-signed yet, Windows
+SmartScreen might pop up the first time - just click More info and Run
+anyway.
+
+The GitHub link is in the description below. Try it out, let me know
+what features you want next, and thanks for watching!"
+
+
+------------------------------------------------------------------------
+PART 3: VIDEO DESCRIPTION & CHAPTERS (COPY-PASTE FOR YOUTUBE)
+------------------------------------------------------------------------
+
+NorthTracks v0.1.0-beta - Free, 100% Local & Privacy-First Windows Music Player
+
+Download on GitHub:
+https://github.com/nishantkumrmishra/NorthTracks/releases/tag/v0.1.0-beta
+
+0:00 Intro (100% Local & Lightweight)
+0:25 Fluent UI, Themes & Home View
+0:55 Search, Artist Pages & Spotify / YouTube Link Import
+1:35 M4A (320k AAC) Downloads & Auto Folder Organization
+2:20 Physical Liked Folder & Instant Delete
+2:45 Synced Lyrics, 10-Band EQ & Playlists
+3:20 Download Options & Outro

@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NorthTracks — 100% Local &amp; Privacy-First Windows Music Player</title>
+    <meta
+      name="description"
+      content="NorthTracks is a fast, 100% local, privacy-first Windows music player built with Tauri 2, Rust, React, and Web Audio API."
+    />
+    <link rel="icon" type="image/png" href="assets/icon.png" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-row">
+        <a class="brand" href="#top">
+          <img src="assets/icon.png" alt="NorthTracks icon" />
+          <span>NorthTracks</span>
+          <span class="version-pill">v0.1.0-beta</span>
+        </a>
+
+        <nav class="nav-links" aria-label="Primary">
+          <a href="#features">Features</a>
+          <a href="#screenshots">Screenshots</a>
+          <a href="#download">Download</a>
+          <a href="https://github.com/nishantkumrmishra/NorthTracks" target="_blank" rel="noreferrer">GitHub</a>
+        </nav>
+
+        <button id="theme-toggle" class="theme-btn" type="button" aria-label="Toggle color theme">
+          <span id="theme-label">Dark Mode</span>
+        </button>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="container">
+          <div class="hero-kicker">
+            <span class="hero-dot" aria-hidden="true"></span>
+            <span>Open-Source Windows Release (MIT License)</span>
+          </div>
+
+          <h1>Music on Windows, 100% local and yours.</h1>
+          <p class="hero-sub">
+            NorthTracks is a lightweight desktop music player built with Tauri 2 (Rust) and React.
+            No logins, no telemetry, and no ads — stream via online CDN, import Spotify or YouTube links,
+            save tagged M4A tracks with cover artwork, and listen with synced lyrics and a 10-band equalizer.
+          </p>
+
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#download">Download v0.1.0-beta</a>
+            <a
+              class="btn btn-secondary"
+              href="https://github.com/nishantkumrmishra/NorthTracks"
+              target="_blank"
+              rel="noreferrer"
+            >
+              View Source on GitHub
+            </a>
+          </div>
+
+          <div class="spec-strip">
+            <span>Under 6 MB Portable</span>
+            <span>Zero Telemetry</span>
+            <span>M4A (320k / 160k AAC) + Artwork</span>
+            <span>Windows 10 / 11 (x64)</span>
+          </div>
+
+          <div class="hero-frame">
+            <img
+              src="assets/search-view.png"
+              alt="NorthTracks Search and Discography view on Windows"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section id="features" class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2>Simple, fast, and built around local files</h2>
+            <p>
+              Designed for clean Windows desktop use without Electron bloat or cloud lock-in.
+            </p>
+          </div>
+
+          <div class="grid-3">
+            <article class="card">
+              <div class="card-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+                  <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                </svg>
+              </div>
+              <h3>100% Local &amp; Private</h3>
+              <p>
+                Zero analytics, zero tracking, and zero accounts. Your music index, settings, EQ curves,
+                and playlists stay strictly on your local Windows drive.
+              </p>
+            </article>
+
+            <article class="card">
+              <div class="card-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="11" cy="11" r="8" />
+                  <path d="m21 21-4.3-4.3" />
+                </svg>
+              </div>
+              <h3>Online CDN + Link Resolver</h3>
+              <p>
+                Search songs, singles, albums, and artists directly on JioSaavn CDN, or paste any
+                <strong>Spotify</strong> or <strong>YouTube Music</strong> URL to match and download tracks.
+              </p>
+            </article>
+
+            <article class="card">
+              <div class="card-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                  <polyline points="7 10 12 15 17 10" />
+                  <line x1="12" y1="15" x2="12" y2="3" />
+                </svg>
+              </div>
+              <h3>Tagged M4A Downloads</h3>
+              <p>
+                Downloads <strong>M4A (320 kbps / 160 kbps AAC)</strong> — not MP3 or lossless FLAC —
+                with embedded tags and <code>cover.jpg</code> organized under <code>Artist\Album\</code>.
+              </p>
+            </article>
+
+            <article class="card">
+              <div class="card-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z" />
+                </svg>
+              </div>
+              <h3>Physical Liked &amp; Clean Delete</h3>
+              <p>
+                Liking a downloaded track physically moves the file into <code>Music\Liked\</code>.
+                Downloaded items also expose a Delete action that cleanly removes files from disk.
+              </p>
+            </article>
+
+            <article class="card">
+              <div class="card-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 6h16" />
+                  <path d="M4 12h10" />
+                  <path d="M4 18h14" />
+                </svg>
+              </div>
+              <h3>Synced Lyrics Engine</h3>
+              <p>
+                Loads local <code>.lrc</code> sidecars, embedded lyrics tags, LRCLIB timestamps, or
+                online lyrics fallback with auto-scroll and <code>+/- 0.5s</code> sync offset controls.
+              </p>
+            </article>
+
+            <article class="card">
+              <div class="card-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="4" y1="21" x2="4" y2="14" />
+                  <line x1="4" y1="10" x2="4" y2="3" />
+                  <line x1="12" y1="21" x2="12" y2="12" />
+                  <line x1="12" y1="8" x2="12" y2="3" />
+                  <line x1="20" y1="21" x2="20" y2="16" />
+                  <line x1="20" y1="12" x2="20" y2="3" />
+                  <line x1="2" y1="14" x2="6" y2="14" />
+                  <line x1="10" y1="8" x2="14" y2="8" />
+                  <line x1="18" y1="16" x2="22" y2="16" />
+                </svg>
+              </div>
+              <h3>10-Band EQ &amp; Audio DSP</h3>
+              <p>
+                Built-in Web Audio <code>32 Hz – 16 kHz</code> equalizer with presets, ReplayGain loudness
+                normalization, configurable crossfade, gapless playback, and sleep timer.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="screenshots" class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2>Inside NorthTracks</h2>
+            <p>Switch views below to preview the desktop interface.</p>
+          </div>
+
+          <div class="tabs" role="tablist" aria-label="App screenshots">
+            <button
+              class="tab-btn is-active"
+              type="button"
+              role="tab"
+              aria-selected="true"
+              data-shot-src="assets/home-view.png"
+              data-shot-alt="NorthTracks Home view"
+              data-shot-caption="Local-first Home screen with collapsed icon rail, Jump Back In, Best Picks, and Liked Songs."
+            >
+              Home
+            </button>
+            <button
+              class="tab-btn"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              data-shot-src="assets/search-view.png"
+              data-shot-alt="NorthTracks Search view"
+              data-shot-caption="Online search with Top Result artist profile, scrollable Songs & Singles, and full discography."
+            >
+              Search
+            </button>
+            <button
+              class="tab-btn"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              data-shot-src="assets/album-detail-view.png"
+              data-shot-alt="NorthTracks Album tracklist view"
+              data-shot-caption="Album view showing 320k AAC quality, individual download/delete actions, and full-album download."
+            >
+              Album &amp; M4A
+            </button>
+            <button
+              class="tab-btn"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              data-shot-src="assets/lyrics-view.png"
+              data-shot-alt="NorthTracks Synced Lyrics view"
+              data-shot-caption="Full-screen synced lyrics with real-time progress highlight, Plain/Synced switch, and +/- 0.5s sync control."
+            >
+              Synced Lyrics
+            </button>
+            <button
+              class="tab-btn"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              data-shot-src="assets/library-import-view.png"
+              data-shot-alt="NorthTracks Library and Link Import menu"
+              data-shot-caption="Local folders and Liked folder indexing alongside Spotify / YouTube link import."
+            >
+              Library &amp; Links
+            </button>
+            <button
+              class="tab-btn"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              data-shot-src="assets/playlists-view.png"
+              data-shot-alt="NorthTracks Custom Playlists view"
+              data-shot-caption="Custom offline-ready playlists with drag-free track management and instant shuffle."
+            >
+              Playlists
+            </button>
+            <button
+              class="tab-btn"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              data-shot-src="assets/settings-view.png"
+              data-shot-alt="NorthTracks Settings view"
+              data-shot-caption="Theme switcher, Windows 11 rounded or Windows 10 sharp corners, storage folders, and audio settings."
+            >
+              Settings
+            </button>
+          </div>
+
+          <div class="showcase-box">
+            <img id="showcase-img" src="assets/home-view.png" alt="NorthTracks Home view" />
+            <p id="showcase-caption" class="showcase-caption">
+              Local-first Home screen with collapsed icon rail, Jump Back In, Best Picks, and Liked Songs.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="download" class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2>Download NorthTracks v0.1.0-beta</h2>
+            <p>Pick the Windows x64 package that fits your setup.</p>
+          </div>
+
+          <div class="grid-3">
+            <article class="card dl-card is-featured">
+              <div>
+                <span class="dl-tag">Recommended</span>
+                <h3>Standard Setup</h3>
+                <p>
+                  Compact installer for modern Windows 10 &amp; 11 PCs. Installs per-user without an
+                  admin prompt and uses system WebView2.
+                </p>
+                <div class="dl-size">NorthTracks_0.1.0-beta_x64-setup.exe (~2.67 MiB)</div>
+              </div>
+              <a
+                class="btn btn-primary"
+                href="https://github.com/nishantkumrmishra/NorthTracks/releases/download/v0.1.0-beta/NorthTracks_0.1.0-beta_x64-setup.exe"
+              >
+                Download Setup
+              </a>
+            </article>
+
+            <article class="card dl-card">
+              <div>
+                <span class="dl-tag">No Install</span>
+                <h3>Portable Single-File</h3>
+                <p>
+                  Standalone executable with statically linked runtime loaders. Drop it into any folder
+                  and launch immediately.
+                </p>
+                <div class="dl-size">NorthTracks_0.1.0-beta_x64-portable.exe (~5.79 MiB)</div>
+              </div>
+              <a
+                class="btn btn-secondary"
+                href="https://github.com/nishantkumrmishra/NorthTracks/releases/download/v0.1.0-beta/NorthTracks_0.1.0-beta_x64-portable.exe"
+              >
+                Download Portable
+              </a>
+            </article>
+
+            <article class="card dl-card">
+              <div>
+                <span class="dl-tag">All-In-One Offline</span>
+                <h3>Full Offline Setup</h3>
+                <p>
+                  Bundles Microsoft Edge WebView2 Offline Installer and Visual C++ DLLs inside one
+                  self-contained setup executable.
+                </p>
+                <div class="dl-size">NorthTracks_0.1.0-beta_x64-offline-setup.exe (~287 MiB)</div>
+              </div>
+              <a
+                class="btn btn-secondary"
+                href="https://github.com/nishantkumrmishra/NorthTracks/releases/download/v0.1.0-beta/NorthTracks_0.1.0-beta_x64-offline-setup.exe"
+              >
+                Download Offline Setup
+              </a>
+            </article>
+          </div>
+
+          <div class="notice-box">
+            <strong>SmartScreen &amp; Compatibility Note:</strong> Beta binaries are not yet code-signed — if
+            Windows SmartScreen appears on first launch, click <strong>More info -&gt; Run anyway</strong>.
+            On Windows 7 SP1, Microsoft ended Evergreen WebView2 support after v109, so WebView2 Runtime v109
+            must be installed separately.
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-row">
+        <span>NorthTracks v0.1.0-beta — MIT License</span>
+        <div class="footer-links">
+          <a href="https://github.com/nishantkumrmishra/NorthTracks/releases/tag/v0.1.0-beta" target="_blank" rel="noreferrer">Release Notes</a>
+          <a href="https://github.com/nishantkumrmishra/NorthTracks/blob/main/docs/progress.md" target="_blank" rel="noreferrer">Progress</a>
+          <a href="https://github.com/nishantkumrmishra/NorthTracks/blob/main/docs/features.md" target="_blank" rel="noreferrer">Features Guide</a>
+          <a href="https://github.com/nishantkumrmishra/NorthTracks/blob/main/docs/architecture.md" target="_blank" rel="noreferrer">Architecture</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
