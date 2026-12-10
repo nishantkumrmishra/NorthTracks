@@ -41,10 +41,9 @@
 
 ---
 
-## 3. Windows Packaging & Compatibility
-- **Installer Artifact:** `NorthTracks_0.1.0-beta_x64-setup.exe` (NSIS `currentUser` setup, no admin UAC prompt required).
-- **Self-Contained Dependencies:**
-  - `webviewInstallMode: offlineInstaller` embeds `MicrosoftEdgeWebView2RuntimeInstallerX64.exe` directly inside the setup executable.
-  - `bundleVCRuntime: true` embeds Visual C++ runtime DLLs alongside `northtracks.exe`.
+## 3. Windows Release Variants & Compatibility
+- **Standard Setup (`NorthTracks_0.1.0-beta_x64-setup.exe`):** Compact NSIS `currentUser` installer (`downloadBootstrapper`) for modern Windows 10/11 PCs without requiring admin UAC elevation.
+- **Portable Binary (`NorthTracks_0.1.0-beta_x64-portable.exe`):** Standalone single-file executable (`static_vcruntime` + statically linked `WebView2Loader`), runnable directly from any folder on Windows 10/11.
+- **Offline Full Setup (`NorthTracks_0.1.0-beta_x64-offline-setup.exe`):** Built with `webviewInstallMode: { "type": "offlineInstaller", "silent": true }` and `bundleVCRuntime: true`, bundling the entire Microsoft Edge WebView2 Offline Installer + VC++ DLLs inside the setup `.exe`.
 - **SmartScreen Notice:** Beta builds are not yet code-signed (`More info -> Run anyway` if prompted by Windows SmartScreen).
 - **Windows 7 Note:** Evergreen WebView2 installers target Windows 10/11 (Microsoft ended Windows 7 support after WebView2 v109). Windows 7 SP1 users must install WebView2 Runtime v109 separately before launching.

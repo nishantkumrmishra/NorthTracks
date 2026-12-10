@@ -39,7 +39,7 @@
     "targets": "nsis",
     "windows": {
       "webviewInstallMode": {
-        "type": "offlineInstaller",
+        "type": "downloadBootstrapper",
         "silent": true
       },
       "bundleVCRuntime": true,
