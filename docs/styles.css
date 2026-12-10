@@ -261,11 +261,17 @@ img {
   color: var(--text-muted);
 }
 
-/* Features grid */
+/* Features & grid */
 .grid-3 {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 1.15rem;
+}
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
 }
 
 .card {
@@ -396,6 +402,46 @@ code {
   color: var(--text);
 }
 
+.guide-stack {
+  display: grid;
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.guide-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 1.35rem;
+  box-shadow: var(--shadow);
+}
+
+.guide-card h3 {
+  margin: 0 0 0.45rem;
+  font-size: 1.1rem;
+}
+
+.guide-card p {
+  margin: 0 0 1rem;
+  font-size: 0.93rem;
+  color: var(--text-muted);
+}
+
+.guide-card img {
+  width: 100%;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+}
+
+.inline-link {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.inline-link:hover {
+  text-decoration: underline;
+}
+
 /* Footer */
 .site-footer {
   border-top: 1px solid var(--border);
@@ -424,7 +470,8 @@ code {
 }
 
 @media (max-width: 900px) {
-  .grid-3 {
+  .grid-3,
+  .grid-2 {
     grid-template-columns: 1fr;
   }
 

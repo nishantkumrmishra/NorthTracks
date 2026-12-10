@@ -24,6 +24,7 @@
           <a href="#features">Features</a>
           <a href="#screenshots">Screenshots</a>
           <a href="#download">Download</a>
+          <a href="#security">Install Guide</a>
           <a href="https://github.com/nishantkumrmishra/NorthTracks" target="_blank" rel="noreferrer">GitHub</a>
         </nav>
 
@@ -341,10 +342,58 @@
           </div>
 
           <div class="notice-box">
-            <strong>SmartScreen &amp; Compatibility Note:</strong> Beta binaries are not yet code-signed — if
-            Windows SmartScreen appears on first launch, click <strong>More info -&gt; Run anyway</strong>.
+            <strong>Windows 7 Compatibility Note:</strong> Windows 10 and 11 (x64) work out of the box.
             On Windows 7 SP1, Microsoft ended Evergreen WebView2 support after v109, so WebView2 Runtime v109
             must be installed separately.
+          </div>
+        </div>
+      </section>
+
+      <section id="security" class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2>First-Time Launch &amp; Security Transparency</h2>
+            <p>
+              Quick visual guide for the Windows SmartScreen prompt and full VirusTotal verification.
+            </p>
+          </div>
+
+          <div class="guide-stack">
+            <article class="guide-card">
+              <h3>1. Opening Past the Blue "Windows protected your PC" Screen</h3>
+              <p>
+                Because <code>v0.1.0-beta</code> does not have a paid commercial Authenticode certificate yet,
+                Windows shows a blue SmartScreen popup on first launch. Click <strong>More info</strong> on
+                the left, then click <strong>Run anyway</strong> at the bottom right.
+              </p>
+              <img
+                src="assets/smartscreen-guide.png"
+                alt="Step-by-step guide showing More info and Run anyway buttons on Windows Defender SmartScreen"
+              />
+            </article>
+
+            <article class="guide-card">
+              <h3>2. VirusTotal Scan Report (65/68 Clean)</h3>
+              <p>
+                Major engines — including <strong>Microsoft</strong>, <strong>CrowdStrike Falcon</strong>,
+                <strong>SentinelOne</strong>, <strong>BitDefender</strong>, <strong>Kaspersky</strong>,
+                <strong>ESET</strong>, <strong>Avast</strong>, <strong>AVG</strong>, and
+                <strong>Malwarebytes</strong> — report <strong>Undetected</strong>. Three static ML scanners
+                flag unsigned NSIS 3.13 installers generically.
+                <a
+                  class="inline-link"
+                  href="https://www.virustotal.com/gui/file/542dbc86b64b4a821e2cf29b17c8b4d2b49526f385d53731d91a4b5852446e11/detection"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  Open full VirusTotal report
+                </a>
+              </p>
+              <img
+                src="assets/virustotal-scan.png"
+                alt="VirusTotal detection page for NorthTracks_0.1.0-beta_x64-setup.exe"
+              />
+            </article>
           </div>
         </div>
       </section>

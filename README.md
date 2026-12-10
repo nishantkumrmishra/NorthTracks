@@ -9,7 +9,6 @@ A fast, 100% local, privacy-first **Windows desktop music player** built with **
 [![License: MIT](https://img.shields.io/badge/LICENSE-MIT-16a34a?style=for-the-badge)](LICENSE)
 
 > **Windows 10 / 11 (x64)** — Choose **Standard Setup** (small installer for modern PCs with WebView2), **Portable EXE** (single-file executable, no install), or **Offline Setup** (WebView2 Offline Installer + VC++ runtime bundled).
-> Beta binaries are not yet code-signed — if Windows SmartScreen appears on first launch, click **More info -> Run anyway**.
 > **Windows 7 Note:** Microsoft ended Evergreen WebView2 support after v109; Windows 7 SP1 requires WebView2 Runtime v109 installed separately.
 
 **Website:** https://nishantkumrmishra.github.io/NorthTracks/
@@ -19,11 +18,40 @@ A fast, 100% local, privacy-first **Windows desktop music player** built with **
 
 ## Download Variants (`v0.1.0-beta`)
 
-| Variant | File | Best For |
-| --- | --- | --- |
-| **Standard Setup** | [NorthTracks_0.1.0-beta_x64-setup.exe](https://github.com/nishantkumrmishra/NorthTracks/releases/download/v0.1.0-beta/NorthTracks_0.1.0-beta_x64-setup.exe) | Modern Windows 10/11 PCs (compact installer, uses system WebView2) |
-| **Portable Single-File** | [NorthTracks_0.1.0-beta_x64-portable.exe](https://github.com/nishantkumrmishra/NorthTracks/releases/download/v0.1.0-beta/NorthTracks_0.1.0-beta_x64-portable.exe) | Run directly without installing (~5.8 MiB standalone binary) |
-| **Full Offline Setup** | [NorthTracks_0.1.0-beta_x64-offline-setup.exe](https://github.com/nishantkumrmishra/NorthTracks/releases/download/v0.1.0-beta/NorthTracks_0.1.0-beta_x64-offline-setup.exe) | PCs without WebView2 or internet (bundles WebView2 + VC++ runtime) |
+| Variant | File | Size | Best For |
+| --- | --- | --- | --- |
+| **Standard Setup** | [NorthTracks_0.1.0-beta_x64-setup.exe](https://github.com/nishantkumrmishra/NorthTracks/releases/download/v0.1.0-beta/NorthTracks_0.1.0-beta_x64-setup.exe) | `2.67 MiB` | Modern Windows 10/11 PCs (compact installer, uses system WebView2) |
+| **Portable Single-File** | [NorthTracks_0.1.0-beta_x64-portable.exe](https://github.com/nishantkumrmishra/NorthTracks/releases/download/v0.1.0-beta/NorthTracks_0.1.0-beta_x64-portable.exe) | `5.79 MiB` | Run directly without installing |
+| **Full Offline Setup** | [NorthTracks_0.1.0-beta_x64-offline-setup.exe](https://github.com/nishantkumrmishra/NorthTracks/releases/download/v0.1.0-beta/NorthTracks_0.1.0-beta_x64-offline-setup.exe) | `287.38 MiB` | PCs without WebView2 or internet (bundles WebView2 + VC++ runtime) |
+
+---
+
+## First-Time Launch: Windows SmartScreen & Security Transparency
+
+### 1. How to Open Past the Blue "Windows protected your PC" Screen
+Because `v0.1.0-beta` is an early open-source beta without a paid commercial Authenticode code-signing certificate yet, Windows shows a blue SmartScreen popup the first time you run the installer or `.exe`:
+
+1. Look below the message on the left side and click the underlined **`More info`** link.
+2. Verify the file name (`NorthTracks_0.1.0-beta_x64-setup.exe`), then click **`Run anyway`** at the bottom right.
+
+![Windows SmartScreen Step-by-Step Guide](docs/assets/smartscreen-guide.png)
+
+### 2. VirusTotal Scan Report & SHA-256 Checksums
+Full report for `NorthTracks_0.1.0-beta_x64-setup.exe`:
+[View VirusTotal Analysis (SHA-256: 542dbc86...)](https://www.virustotal.com/gui/file/542dbc86b64b4a821e2cf29b17c8b4d2b49526f385d53731d91a4b5852446e11/detection)
+
+![VirusTotal Detection Report](docs/assets/virustotal-scan.png)
+
+- **65/68 security vendors report `Undetected`** — including **Microsoft Defender**, **CrowdStrike Falcon**, **SentinelOne**, **BitDefender**, **Kaspersky**, **ESET-NOD32**, **Malwarebytes**, **Avast**, **AVG**, **Sophos**, **Symantec**, and **Google**.
+- **Why 3 static ML engines (`Arctic Wolf`, `DeepInstinct`, `SecureAge`) show generic flags:** Tauri wraps Windows installers using **NSIS 3.13 (`lzma,solid`)** without a paid signing certificate. Creating the app executable, registering Start Menu/Uninstall entries, and loading Windows Restart Manager (`RstrtMgr.DLL`) during setup triggers generic static machine-learning heuristics on unsigned NSIS archives.
+- **Full source transparency:** NorthTracks is 100% open source under the MIT License and can also be compiled directly from source (see [Build From Source](#build-from-source) below).
+
+#### Release SHA-256 Checksums
+```text
+542dbc86b64b4a821e2cf29b17c8b4d2b49526f385d53731d91a4b5852446e11  NorthTracks_0.1.0-beta_x64-setup.exe
+fe8e24df9e1fd4dd7a04cb98ec3ed5c3a2e47ea7d42c41eed73a4f51bcb04e46  NorthTracks_0.1.0-beta_x64-portable.exe
+442c84375b0fac09ef8254f9920eb7bdbff890cbb74805f0f85125d042d3048a  NorthTracks_0.1.0-beta_x64-offline-setup.exe
+```
 
 ---
 
